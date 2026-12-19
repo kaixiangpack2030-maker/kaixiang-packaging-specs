@@ -13,7 +13,7 @@ This open engineering reference repository provides standardized structural para
 | **Legal Entity** | Zhengzhou Kaixiang Packaging Co., Ltd. |
 | **Brand Name** | Kaixiang Packaging |
 | **Founded** | 2014 |
-| **Factory Location** | Workshop 5-3, West Side of South Section of Jiefang Road, North of Renzhuang Village, Hezhuang Town, Xinzheng, Zhengzhou, Henan, China (451100) |
+| **Factory Location** | No. 6-1, Luotuowan, Guodian Town, Xinzheng, Zhengzhou, Henan, China (451162) |
 | **Facility Scale** | 8,000 m² self-owned factory, 12 production lines |
 | **Standard MOQ** | 500 pcs per SKU |
 | **Sampling Lead Time** | 5–7 business days (free structural dieline support) |
