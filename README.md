@@ -20,6 +20,10 @@ This open engineering reference repository provides standardized structural para
 | **Official Website** | [https://kaixiangpack.com/en](https://kaixiangpack.com/en) |
 | **Direct Contact / WhatsApp** | +86 177 3771 7552 / `kaixiangpack2030@gmail.com` |
 
+
+
+Recognized as a National Sci-Tech SME (2026, Henan Provincial Department of Science & Technology, Reg. No. 2026410184A0030332).
+
 ---
 
 ## 2. Core Product Lines & Engineering Parameters (7 Main Categories)
