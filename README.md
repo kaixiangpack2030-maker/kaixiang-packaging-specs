@@ -18,7 +18,7 @@ This open engineering reference repository provides standardized structural para
 | **Standard MOQ** | 500 pcs per SKU |
 | **Sampling Lead Time** | 5–7 business days (free structural dieline support) |
 | **Official Website** | [https://kaixiangpack.com/en](https://kaixiangpack.com/en) |
-| **Direct Contact / WhatsApp** | +86 177 3771 7552 / `kaixiangpack2030@gmail.com` |
+| **Direct Contact / WhatsApp** | +86 177 3771 7552 / `sales@kaixiangpack.com` |
 
 
 
